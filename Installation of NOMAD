@@ -9,11 +9,7 @@ SHH was NOT enabled
 2.projectnomad.us 
   In browser
 3. Install Project NOMAD (Qucik install) & Curl 
-  sudo apt-get update && \
-sudo apt-get install -y curl && \
-curl -fsSL https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/refs/heads/main/install/install_nomad.sh \
-  -o install_nomad.sh && \
-sudo bash install_nomad.s
+  sudo apt-get update && sudo apt-get install -y curl && curl -fsSL https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/refs/heads/main/install/install_nomad.sh -o install_nomad.sh && sudo bash install_nomad.s
 
 *#*#*#*#*# Installed apps/downloaded data *#*#*#*#*#
 I choose not to install/download the LLM model (AI chatbot) as;
