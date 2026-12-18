@@ -9,7 +9,7 @@ Steps I took:
 2. Downloaded FDA Drug Data - didn't work
 
 1. sudo bash /opt/project-nomad/update_nomad.sh - Updates nomad 
-2. Then tried to re-dwonload the FDA Drug Data - didn't work 
+2. Then tried to re-download the FDA Drug Data - didn't work 
 
 1. curl -s https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/main/collections/kiwix-categories.json | grep -A 100 -i "medicine" - grabs from GitHub 
 2. Din't work
