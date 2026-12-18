@@ -1,0 +1,17 @@
+Issues with Ubuntu 
+N/A
+
+Issues with NOMAD downloads
+1. Issue with FDA Drug Reference -18/12/26-
+  While downloading the medical files, the FDA Drug Reference was unable to be downloaded. This is a common and documented issue. 
+Steps I took:
+1. http://localhost:8080/drug-reference 
+2. Downloaded FDA Drug Data - didn't work
+
+1. sudo bash /opt/project-nomad/update_nomad.sh - Updates nomad 
+2. Then tried to re-dwonload the FDA Drug Data - didn't work 
+
+1. curl -s https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/main/collections/kiwix-categories.json | grep -A 100 -i "medicine" - grabs from GitHub 
+2. Din't work
+
+1. I ended up manually selecting the files I wanted from the Kiwix Library, as I am in Australia (no FDA) and wanted to select more medical files. 
