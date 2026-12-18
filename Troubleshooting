@@ -12,6 +12,6 @@ Steps I took:
 2. Then tried to re-download the FDA Drug Data - didn't work 
 
 1. curl -s https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/main/collections/kiwix-categories.json | grep -A 100 -i "medicine" - grabs from GitHub 
-2. Dind't work
+2. Didn't fix issue 
 
 1. I ended up manually selecting the files I wanted from the Kiwix Library, as I am in Australia (differences with FDA) and wanted to select different medical files. 
