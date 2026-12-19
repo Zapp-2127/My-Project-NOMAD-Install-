@@ -6,7 +6,7 @@ Please do keep an eye on temperature/ external power supply e.g wall power or se
 
 - sudo nano /etc/systemd/logind.conf - Enters 'settings'
 Delete the hash symbol (#) for lines YOU WANT. I removed the hash for or changed the settings for (connected to power for majority of download);
-'HandleLidSwitchDocked=ignore', 'HandleLidSwitchDocked=ignore' & 'HandleLidSwitchExternalPower=ignore' 
+'HandleLidSwitch=ignore', 'HandleLidSwitchExternalPower=ignore' & 'HandleLidSwitchDocked=ignore'.
 - sudo systemctl restart systemd-logind - Restarts device 
 
 Like previously said, I DO NOT encourage you to change anything to do with external power and sleep mode. It is safest to keep the settings as recommended (sleep mode with lid closed and/or on external power).
