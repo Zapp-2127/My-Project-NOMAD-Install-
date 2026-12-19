@@ -2,14 +2,15 @@
 As there is a lot of data to download, being able to close your laptop or put your PC into 'sleep' mode is nice as long as you check regularly for heat, download progress/internet connection and battery percentage. 
 As my download took a long time, I personally wanted my laptop to remain downloading with the 'lid' closed.
 Works on Ubuntu version 26.04.1 LTS -19/12/2026-
-Please do keep an eye on temperature/ external power supply e.g wall power or separate battery. 
+Please do keep an eye on temperature/ external power supply e.g wall power or separate battery during any downloads or usage. 
 
 - sudo nano /etc/systemd/logind.conf - Enters 'settings'
 Delete the hash symbol (#) for lines YOU WANT. I removed the hash for or changed the settings for (connected to power for majority of download);
 'HandleLidSwitch=ignore', 'HandleLidSwitchExternalPower=ignore' & 'HandleLidSwitchDocked=ignore'.
 - sudo systemctl restart systemd-logind - Restarts device 
 
-Like previously said, I DO NOT encourage you to change anything to do with external power and sleep mode. It is safest to keep the settings as recommended (sleep mode with lid closed and/or on external power).
+Like previously said, I DO NOT encourage you to change anything to do with external power and sleep mode. It is safest to keep the settings as recommended 
+(sleep mode with lid closed and/or on external power for this situation).
 I, however, was sitting next to my laptop the entire time and could monitor it's temperature, but still wanted to continue to download when the lid was closed. 
 
 *#*#*#*#*# Maps #*#*#*#*#*
@@ -19,7 +20,7 @@ After set-up, you can either re-enter the 'Easy set-up' option to install maps, 
 
 *#*#*#*#*# Internet #*#*#*#*#*
 If possible, I encourage you to start this project/download somewhere with very good internet. Whether that be high-speed internet or ethernet, fast Wi-fi is a need.
-Due to my laptop being lower-end, there is no ethernet port, meaning I had to use Wi-fi. While this didn't take anymore then a day, it certainly made the download
-much slower then it needed to be, especially with the complete version of Wikipedia (115GB at time of download).
+Due to my laptop being lower-end, there is no ethernet port, meaning I had to use Wi-fi. This certainly made the download much slower than it needed to be, especially 
+with the complete version of Wikipedia (115GB at time of download).
 
 Average 2.5 - 4mps Max 10mps (Wi-fi) -18/12/26- -19/12/26-
