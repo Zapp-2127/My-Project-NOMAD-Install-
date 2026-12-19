@@ -1,19 +1,19 @@
 *#*#*#*#*# Sleep Mode #*#*#*#*#*
-As there is a lot of data to download, being able to close your lapypp or put your PC into 'sleep' mode is nice as long as you check reguraly for heat, download and battery. 
-As my download took a long time, I perosnally wanted my laptop to remain downloading with the 'lid' closed.
-Works on Ubuntu version 26.04.1 LTS
-Please do keep an eye on tempureature/ external power supply e.g wall power or seperate battery. 
+As there is a lot of data to download, being able to close your laptop or put your PC into 'sleep' mode is nice as long as you check regularly for heat, download progress/internet connection and battery percentage. 
+As my download took a long time, I personally wanted my laptop to remain downloading with the 'lid' closed.
+Works on Ubuntu version 26.04.1 LTS -19/12/2026-
+Please do keep an eye on temperature/ external power supply e.g wall power or separate battery. 
 
 - sudo nano /etc/systemd/logind.conf - Enters 'settings'
-Delete the hash symbol (#) for lines YOU WANT. I removed the hash for or changed the settings for;
+Delete the hash symbol (#) for lines YOU WANT. I removed the hash for or changed the settings for (connected to power for majority of download);
 'HandleLidSwitchDocked=ignore', 'HandleLidSwitchDocked=ignore' & 'HandleLidSwitchExternalPower=ignore' 
 - sudo systemctl restart systemd-logind - Restarts device 
 
-Like perviously said, I do not encurage you to change anything to do with external power and sleep mode. It is safest to keep the settings as recconmended (sleep mode with lid closed and/or on external power).
-I however was sitting next to my laptop the entire time and could monitor it's temputure, but still wanted to conitnue to download when the lid was closed. 
+Like previously said, I DO NOT encourage you to change anything to do with external power and sleep mode. It is safest to keep the settings as recommended (sleep mode with lid closed and/or on external power).
+I, however, was sitting next to my laptop the entire time and could monitor it's temperature, but still wanted to continue to download when the lid was closed. 
 
 *#*#*#*#*# Maps #*#*#*#*#*
-During the intial 'Easy set-up' of NOMAD, there is an option to download maps. These maps are of the U.S.A, and do not offer any other maps on this screen. 
+During the initial 'Easy set-up' of NOMAD, there is an option to download maps. These maps are of the U.S.A, and do not offer any other maps on this screen. 
 To access other areas, click on the 'Maps Manager' option. There you can add specific countries or areas that are not included in the U.S.A region 
 After set-up, you can either re-enter the 'Easy set-up' option to install maps, or access it from the 'Settings' - 'Map Manager' then install.
 
@@ -21,3 +21,5 @@ After set-up, you can either re-enter the 'Easy set-up' option to install maps, 
 If possible, I encourage you to start this project/download somewhere with very good internet. Whether that be high-speed internet or ethernet, fast Wi-fi is a need.
 Due to my laptop being lower-end, there is no ethernet port, meaning I had to use Wi-fi. While this didn't take anymore then a day, it certainly made the download
 much slower then it needed to be, especially with the complete version of Wikipedia (115GB at time of download).
+
+Average 3 - 3.5mps Max 5mps (Wi-fi) -18/12/26- -19/12/26-
