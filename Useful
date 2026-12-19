@@ -1,0 +1,12 @@
+*#*#*#*#*# Sleep Mode #*#*#*#*#*
+As there is a lot of data to download, being able to close your lapypp or put your PC into 'sleep' mode is nice. For some installs (depending on version of Ubuntu) 
+you may need to alter these commands slightly, or alternatively you may be able to access through a different way.
+
+- sudo nano /etc/systemd/logind.conf - Enters 'settings'
+Delete the hash symbol (#) for lines you WANT. I removed the hash for or changed the settings for;
+'HandleLidSwitchDocked=ignore', 'HandleLidSwitchDocked=ignore' & 'HandleLidSwitchExternalPower=ignore' 
+- sudo systemctl restart systemd-logind - Restarts device 
+
+*#*#*#*#*# Maps #*#*#*#*#*
+During the intial 'Easy set-up' of NOMAD, there is an option to download maps. These maps are of the U.S.A, and do not offer any other maps on this screen. 
+To access other areas, click on the 'Maps Manager' option. There you can add specfic countries or areas that are not included in the U.S.A region 
