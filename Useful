@@ -9,8 +9,8 @@ Delete the hash symbol (#) for lines YOU WANT. I removed the hash for or changed
 'HandleLidSwitch=ignore', 'HandleLidSwitchExternalPower=ignore' & 'HandleLidSwitchDocked=ignore'.
 - sudo systemctl restart systemd-logind - Restarts device 
 
-Like previously said, I DO NOT encourage you to change anything to do with external power and sleep mode. It is safest to keep the settings as recommended 
-(sleep mode with lid closed and/or on external power for this situation).
+Like previously said, I DO NOT encourage you to change anything to do with sleep mode, especially not involving external power or long periods of time. 
+It is safest to keep the settings as recommended (sleep mode with lid closed and/or on external power for this situation).
 I, however, was sitting next to my laptop the entire time and could monitor it's temperature, but still wanted to continue to download when the lid was closed. 
 
 *#*#*#*#*# Maps #*#*#*#*#*
